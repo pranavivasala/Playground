@@ -1,0 +1,6 @@
+{
+  "name": "Public Buyer — Meet J. Submission Dossier",
+  "description": "Executive marketing submission dossier for SmartDocs (PublicBuyer.ai), featuring the under-150-word LinkedIn post for City Procurement Directors, strategic rationale, live word counter, and complete README.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
